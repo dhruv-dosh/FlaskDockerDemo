@@ -57,7 +57,7 @@ HTML_TEMPLATE = """
 </head>
 <body>
     <div class="container">
-        <h1>🐍 Flask Demo Application</h1>
+        <h1>🐍 Flask Demo Application updated</h1>
         <div class="info">
             <h3>App Information:</h3>
             <p><strong>Environment:</strong> {{ env }}</p>
